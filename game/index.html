@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Lantern Keeper&rsquo;s Attic</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" aria-label="The Lantern Keeper's Attic: light the attic lantern before night falls"></canvas>
+
+  <header id="hud-top">
+    <div class="hud-title">THE LANTERN KEEPER&rsquo;S ATTIC <span>&middot; Emberwick</span></div>
+    <div id="objective">Objective &mdash; light the attic lantern before night falls.</div>
+  </header>
+
+  <div id="hint">Click something in the room &mdash; or press Tab to look around it.</div>
+
+  <div id="dialogue">
+    <div id="dialogue-speaker">Milo</div>
+    <p id="dialogue-text">Night is coming over Emberwick, and the lighthouse lamp is dark.</p>
+    <div id="inventory" aria-label="Inventory">
+      <button id="slot-1" class="slot" type="button"></button>
+      <button id="slot-2" class="slot" type="button"></button>
+    </div>
+  </div>
+
+  <div id="tooltip" class="hidden"></div>
+</div>
+
+<!-- Read aloud, never shown: the status line screen readers announce. -->
+<p id="status" role="status" aria-live="polite"></p>
+
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
